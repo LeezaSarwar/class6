@@ -1,0 +1,22 @@
+# Python Lesson Examples
+
+This repository contains simple Python code examples for the following lessons:
+
+1. **Exception Handling** (`exception_handling.py`)  
+   Learn how to handle errors gracefully using try-except blocks, including handling specific exceptions like `ValueError` and `ZeroDivisionError`.
+
+2. **File Handling** (`file_handling.py`)  
+   Demonstrates how to write to and read from files using Python’s built-in file handling methods.
+
+3. **Math, DateTime, and Calendar** (`math_datetime_calendar.py`)  
+   Examples showcasing usage of the `math` module, working with current date and time using `datetime`, and displaying a monthly calendar using the `calendar` module.
+
+---
+
+## How to run
+
+1. Clone the repository:
+
+   ```bash
+   git clone <repository_url>
+   cd <repository_name>
